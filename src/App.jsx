@@ -6,7 +6,7 @@ import Services from "./components/Services"
 import Faq from "./components/Faq"
 import Footer from "./components/Footer"
 import Realisations from "./components/Realisations"
-import WhatshAppButton from "./components/WhatshappButton"
+import WhatshAppButton from "./components/WhatshAppButton"
 
 function App() {
   return (
