@@ -6,7 +6,7 @@ import Services from "./components/Services"
 import Faq from "./components/Faq"
 import Footer from "./components/Footer"
 import Realisations from "./components/Realisations"
-import WhatsAppButton from "./components/WhatshappButton"
+import WhatshAppButton from "./components/WhatshappButton"
 
 function App() {
   return (
@@ -19,7 +19,7 @@ function App() {
       <Realisations />
       <Faq />
       <Footer />
-      <WhatsAppButton />
+      <WhatshAppButton />
     </div>
 
   )
